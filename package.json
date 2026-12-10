@@ -1,0 +1,10 @@
+{
+  "name": "devops-task-1",
+  "version": "1.0.0",
+  "description": "My first DevOps CI/CD application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --check index.js"
+  }
+}
